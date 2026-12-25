@@ -27,7 +27,7 @@ I also work on product development and internal tools in private repositories.
 
 ### Contact
 
-📧 [hanizex@gmail.com](mailto:hanizex@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/hanizex)
+🔗 Website and blog: [mykola.pp.ua](https://mykola.pp.ua) · 📧 [hanizex@gmail.com](mailto:hanizex@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/hanizex)
 
 🌐 English · Ukrainian
 
